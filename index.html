@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>简截 · 专门管截图的本地相册</title>
+  <style>
+    :root {
+      --bg: #FAFAF7;
+      --card: #FFFFFF;
+      --text: #1A1F1E;
+      --muted: #5F6B68;
+      --accent: #1F6F5F;
+      --border: #E6E6E1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111514;
+        --card: #1C2220;
+        --text: #EEF3F1;
+        --muted: #9AA8A4;
+        --accent: #4FB8A3;
+        --border: #2A312F;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .hero { text-align: center; margin-bottom: 36px; }
+    .hero img {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 12px 30px rgba(10, 50, 42, 0.22);
+    }
+    .hero h1 { margin: 16px 0 6px; font-size: 32px; }
+    .hero p { margin: 0; color: var(--muted); font-size: 16px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .card h2 { margin: 0 0 6px; font-size: 17px; color: var(--accent); }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <img src="icon.png" alt="简截 App 图标">
+      <h1>简截</h1>
+      <p>不做照片，只管截图 · 100% 本地离线</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>自动分类 + 自定义文件夹</h2>
+        <p>自动按来源 App 归类，长按任意截图即可拖入左侧自定义文件夹，支持置顶、排序与整组清理。</p>
+      </div>
+      <div class="card">
+        <h2>离线识字与全文搜索</h2>
+        <p>本机 Vision OCR 中英文文字识别与一键复制，搜图里的关键词秒定位，不上传任何图片。</p>
+      </div>
+      <div class="card">
+        <h2>长截图无缝拼接</h2>
+        <p>选 2–10 张聊天记录、网页或订单截图，自动识别重叠与标题栏，一键拼成完整长图。</p>
+      </div>
+      <div class="card">
+        <h2>极简零打扰</h2>
+        <p>没有账号、没有云端、没有广告，所有处理均在您的 iPhone 本地完成。</p>
+      </div>
+    </div>
+
+    <footer>
+      <a href="support.html">技术支持</a>
+      <a href="privacy.html">隐私政策</a>
+      <a href="mailto:support_bin@163.com">联系邮箱</a>
+    </footer>
+  </main>
+</body>
+</html>
